@@ -33,6 +33,7 @@ A curated list of tools, resources, and platforms for live streamers on Twitch, 
 - **[Voicemod](https://www.voicemod.net)** — Real-time voice changer
 - **[VoiceMeeter](https://vb-audio.com/Voicemeeter/)** — Virtual audio mixer
 - **[Krisp](https://krisp.ai)** — AI-powered noise cancellation
+- **[Klakk](https://tryklakk.com/en/windows/)** — Adds keyboard sounds as you type on Windows. Streams can include them when they capture the app’s audio (3-day trial, then paid).
 
 ## 📚 Learning Resources
 
